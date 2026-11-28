@@ -1,0 +1,35 @@
+BROSTERÍA GIOVANITA - PROYECTO WEB
+===================================
+
+ARCHIVOS
+- index.html: estructura y contenido de las pantallas.
+- styles.css: colores, distribución, tarjetas, animaciones y adaptación móvil.
+- script.js: navegación, filtros y catálogo de platos/bebidas.
+- img/: logo oficial y fotografías de muestra generadas para reemplazar.
+
+CÓMO ABRIR
+1. Descomprime el ZIP.
+2. Abre la carpeta Brosteria_Giovanita en Visual Studio Code.
+3. Abre index.html.
+4. Si tienes Live Server, clic derecho > Open with Live Server.
+   También puedes abrir index.html directamente en el navegador.
+
+CÓMO CAMBIAR UNA FOTO
+1. Coloca tu foto dentro de la carpeta img.
+2. En script.js busca el producto correspondiente.
+3. Cambia el valor de foto:"nombre-actual.jpg" por el nombre de tu archivo.
+   Ejemplo: foto:"mi-hamburguesa.jpg".
+4. Guarda y actualiza el navegador.
+
+LOGO
+El archivo img/logo-giovanita.jpeg es el logo oficial que compartiste.
+No lo reemplaces si deseas conservar la identidad actual.
+
+NOTA SOBRE LAS FOTOS
+Las fotografías de productos incluidas son imágenes de muestra generadas para
+dar forma al diseño. Puedes sustituirlas por las fotografías reales del local.
+
+CATÁLOGO
+Se conservaron los nombres y precios transcritos de los afiches compartidos.
+La descripción de "Especial" y algunas bebidas sin receta detallada se dejó
+genérica para no inventar ingredientes.

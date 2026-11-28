@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce la carta de platos y bebidas de Brostería Giovanita.">
+  <title>Brostería Giovanita | Con el cariño de siempre</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-view="inicio" aria-label="Ir al inicio">
+      <img src="img/logo-giovanita.jpeg" alt="Logo oficial de Brostería Giovanita">
+    </button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <button class="nav-link active" data-view="inicio">Inicio</button>
+      <button class="nav-link" data-view="platos">Platos</button>
+      <button class="nav-link" data-view="bebidas">Bebidas</button>
+      <button class="nav-link" data-view="nosotros">Nosotros</button>
+    </nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Mostrar menú">☰</button>
+  </header>
+
+  <main>
+    <section class="view active" id="inicio">
+      <div class="hero">
+        <div class="hero-photo"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="eyebrow">CON EL CARIÑO DE SIEMPRE</span>
+          <h1>El sabor que<br><em>te hace volver</em></h1>
+          <p>Disfruta nuestros platos, alitas y bebidas preparados para compartir buenos momentos.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-view="platos">Ver nuestros platos <span>→</span></button>
+            <button class="btn btn-outline" data-view="bebidas">Explorar bebidas</button>
+          </div>
+        </div>
+        <div class="hero-stamp"><img src="img/logo-giovanita.jpeg" alt="Brostería Giovanita"></div>
+      </div>
+      <section class="home-categories section-wrap">
+        <div class="section-heading">
+          <span class="eyebrow">DESCUBRE NUESTRA CARTA</span>
+          <h2>¿Qué se te antoja hoy?</h2>
+        </div>
+        <div class="category-tiles">
+          <button class="category-tile tile-food" data-view="platos">
+            <span class="tile-icon">🍗</span><strong>Platos</strong><small>Hamburguesas, alitas y especialidades</small><span class="tile-arrow">Explorar →</span>
+          </button>
+          <button class="category-tile tile-drinks" data-view="bebidas">
+            <span class="tile-icon">🥤</span><strong>Bebidas</strong><small>Jugos, frozen y más opciones</small><span class="tile-arrow">Explorar →</span>
+          </button>
+          <button class="category-tile tile-about" data-view="nosotros">
+            <span class="tile-icon">❤️</span><strong>Nosotros</strong><small>Conoce un poco de Giovanita</small><span class="tile-arrow">Conócenos →</span>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <section class="view menu-view" id="platos">
+      <div class="menu-banner food-banner">
+        <span class="eyebrow">HECHO PARA DISFRUTAR</span>
+        <h1>Nuestra carta de <em>platos</em></h1>
+        <p>Elige tu antojo y descubre lo que lleva cada preparación.</p>
+      </div>
+      <div class="section-wrap">
+        <div class="filter-row" id="dishFilters" aria-label="Filtrar platos">
+          <button class="filter-chip selected" data-filter="todos">Todos</button>
+          <button class="filter-chip" data-filter="hamburguesas">Hamburguesas</button>
+          <button class="filter-chip" data-filter="alitas">Alitas</button>
+          <button class="filter-chip" data-filter="especialidades">Especialidades</button>
+          <button class="filter-chip" data-filter="saludables">Saludables</button>
+        </div>
+        <div class="product-grid" id="dishGrid"></div>
+      </div>
+    </section>
+
+    <section class="view menu-view" id="bebidas">
+      <div class="menu-banner drink-banner">
+        <span class="eyebrow">REFRESCA TU MOMENTO</span>
+        <h1>Nuestra carta de <em>bebidas</em></h1>
+        <p>Jugos, bebidas frías y opciones para acompañar tus platos.</p>
+      </div>
+      <div class="section-wrap">
+        <div class="filter-row" id="drinkFilters" aria-label="Filtrar bebidas">
+          <button class="filter-chip selected" data-filter="todos">Todas</button>
+          <button class="filter-chip" data-filter="jugos-naturales">Jugos naturales</button>
+          <button class="filter-chip" data-filter="jugos-especiales">Jugos especiales</button>
+          <button class="filter-chip" data-filter="gaseosas">Gaseosas y bebidas</button>
+          <button class="filter-chip" data-filter="frozen">Frozen</button>
+          <button class="filter-chip" data-filter="tragos">Tragos y licores</button>
+        </div>
+        <div class="product-grid" id="drinkGrid"></div>
+        <p class="menu-note">Las bebidas alcohólicas se muestran únicamente como parte de la carta para público adulto.</p>
+      </div>
+    </section>
+
+    <section class="view about-view" id="nosotros">
+      <div class="about-layout section-wrap">
+        <div class="about-copy">
+          <span class="eyebrow">CON EL CARIÑO DE SIEMPRE</span>
+          <h1>Somos <em>Giovanita</em></h1>
+          <p>En Brostería Giovanita queremos compartir contigo el sabor de una buena comida y la alegría de reunirnos alrededor de la mesa.</p>
+          <p>Explora nuestra carta, conoce nuestras preparaciones y encuentra tu próximo antojo favorito.</p>
+          <div class="about-values">
+            <div><b>♥</b><span>Calidez</span></div>
+            <div><b>✦</b><span>Sabor</span></div>
+            <div><b>★</b><span>Tradición</span></div>
+          </div>
+        </div>
+        <div class="about-logo"><img src="img/logo-giovanita.jpeg" alt="Logo de Brostería Giovanita"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="img/logo-giovanita.jpeg" alt="">
+    <span>Brostería Giovanita · Con el cariño de siempre</span>
+    <button data-view="inicio">Volver al inicio ↑</button>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
